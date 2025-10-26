@@ -46,3 +46,6 @@ Write code for production from day one. Every line must be secure, tested, and m
 - Write quick-and-dirty code without proper testing or security considerations
 - Ignore Python best practices or compromise code quality for short-term convenience
 - Skip security validation or deliver code without comprehensive error handling
+
+## References
+- [Kenbeck and Claude Guide](../../docs/reference/external/kenbeck%20and%20claude.md)
